@@ -56,6 +56,7 @@ pub struct ClientConfig {
     pub secret_key: String,
     #[serde(default)]
     pub remote_url_source: Option<String>,
+    pub tun: bool,
 }
 
 pub fn encode(text: &str) -> String {
